@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Styles/Poligonos.CSS">
+    <link rel="icon" href="../Images/ShapeI.png">
+    <title>Calculadora de áreas</title>
+</head>
+<body>
+    <div class="Contenedor">
+        <div class="Cont_1">
+            <header>
+                <h1>Elige tu polígono:</h1>
+            </header>
+        </div>
+
+        <div class="Principal">
+            <div class="Foto">
+                <figure>
+                    <img src="../Images/Shape.png" alt="">
+                    <label for="ans" class="result-label">El área es: <span id="ans"></span></label>
+                </figure>
+            </div>
+            <form id="Figuras">
+                <label>
+                    <input type="radio" name="shape" value="cuadrado" onclick="showInputs('cuadrado')"> Cuadrado
+                </label><br>
+                <label>
+                    <input type="radio" name="shape" value="rectangulo" onclick="showInputs('rectangulo')"> Rectángulo
+                </label><br>
+                <label>
+                    <input type="radio" name="shape" value="paralelogramo" onclick="showInputs('paralelogramo')"> Paralelogramo
+                </label><br>
+                <label>
+                    <input type="radio" name="shape" value="triangulo" onclick="showInputs('triangulo')"> Triángulo
+                </label><br>
+        
+                <div class="inputs">
+                    <label for="base">La base es:</label>
+                    <input type="number" id="input-base" name="base">
+
+                    <div id="altura-wrapper">
+                        <label for="altura">La altura es:</label>
+                         <input type="number" id="input-altura" name="altura">
+                    </div>
+
+                </div>    
+                <div class="botones">
+                    <button class="Cnv" type="button" onclick="calcularArea()">Calcular Área</button>
+                    <button class="Cl" onclick="Limpiar()">Limpiar</button>
+                </div>
+            </form>
+        </div>
+        <script src="../Scripts/Poligonos.JS"></script>
+    </div>
+</body>
+</html>

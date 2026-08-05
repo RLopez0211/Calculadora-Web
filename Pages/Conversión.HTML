@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Styles/Metricas.CSS">
+    <link rel="icon" href="../Images/CashI.png">
+    <title>Conversor monetario</title>
+</head>
+<body>
+    <div class="Contenedor">
+        <div class="Cont_1">
+            <header>
+                <h1>Convierta su moneda</h1>
+            </header>
+        </div>
+        
+        <div class="Principal">
+            <div class="Foto">
+                <figure>
+                    <img src="../Images/Cash.png" alt="Logo">
+                    <label for="Ans" class="result-label">Tienes: <span id="Ans"></span></label>
+                </figure>
+            </div>
+
+            <div class="Conversor">
+                <label for="Cantidad"> Intruduzca la cantidad a convertir:</label>
+                <input type="number" id="Cantidad">
+    
+                <label for="TasaC">Tasa de Cambio</label>
+                <input type="number" id="TasaC" placeholder="Ingrese la tasa de cambio">
+    
+                <label for="TipoC">Convertir de</label>
+                <select id="TipoC">
+                    <option value="c_to_d">Córdobas a Dólares</option>
+                    <option value="d_to_c">Dólares a Córdobas</option>
+                </select>
+    
+                <div class="botones">
+                    <button class="Cnv"   onclick="Convertir()">Convertir</button>
+                    <button class="Cl"  onclick="Limpiar()">Limpiar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../Scripts/Conversión.JS"></script>
+</body>
+</html>

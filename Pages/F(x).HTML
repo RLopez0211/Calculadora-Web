@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Styles/F(x).CSS">
+    <link rel="icon" href="../Images/Prb.png">
+    <title>Función cuadrática</title>
+</head>
+<body>
+    <div class="Contenedor">
+        <div class="Titulo">
+            <header>
+                <h1>Resolvamos una ecuación cuadrática:</h1>
+            </header>
+        </div>
+        <div class="Foto">
+            <figure>
+                <img src="../Images/Parábola.png" alt="">
+            </figure>
+            <label id="Ans" class="Ans"> Las raíces solución son:</label>
+        </div>
+        <form>
+            <label for="na">Ingresa la primera constante:</label>
+            <input type="number" placeholder="a" class="input" id="na">
+
+            <label for="nb">Ingresa la segunda constante:</label>
+            <input type="number" placeholder="b" class="input" id="nb">
+
+            <label for="nc">Ingresa la tercera constante:</label>
+            <input type="number" placeholder="c" class="input" id="nc">
+
+            <div>
+                <input class="Resolver" type="button" class="btn" value="Resolver" onclick="ResolverEc()">
+                <button class="Cl" onclick="Limpiar()">Limpiar</button>
+            </div>
+        </form>
+    </div>
+    <script src="../Scripts/F(x).JS"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Styles/Metricas.CSS">
+    <link rel="icon" href="../Images/TempI.png">
+    <title>Unidades térmicas</title>
+</head>
+<body>
+    <div class="Contenedor">
+        <div class="Cont_1">
+            <header>
+                <h1>Convirtamos unidades térmicas!</h1>
+            </header>
+        </div>
+
+        <div class="Principal">
+            <div class="Foto">
+                <figure>
+                    <img src="../Images/Temp.png" alt="">
+                    <label for="Ans" class="result-label">Temperatura:<span id="Ans"></span></label>
+                </figure>
+            </div>
+    
+            <div class="Conversor">
+                <label for="Grados"> Grados:</label>
+                <input type="number" id="Grados">
+    
+                <label for="TipoC">Convertir de:</label>
+                <select id="TipoC">
+                    <option value="c_to_f">Celsius a Fahrenheit</option>
+                    <option value="f_to_c">Fahrenheit a Celsius</option>
+                </select>
+                
+                <div class="botones">
+                    <button class="Cnv"  onclick="Calcular()">Convertir</button>
+                    <button class="Cl" onclick="Limpiar()">Limpiar</button>
+                </div>
+                <script src="../Scripts/Metricas.JS"></script>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

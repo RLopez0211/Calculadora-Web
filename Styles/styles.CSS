@@ -1,0 +1,370 @@
+#C_principal{
+    width: 85%;
+    margin: 1rem auto;
+    display: flex;
+    flex-flow: row wrap;
+    background: #F6B17A;
+    color: whitesmoke;
+    border-radius: 36px;
+    justify-content: center;
+    align-items: center; /*Alineación vertical*/
+}
+
+.Encabezado{
+    flex-flow: row wrap;
+    width: 100%;
+    border-radius: 36px;
+}
+
+.Encabezado header{
+    background: #FFE8C8;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 36px 36px 0px 0px; 
+}
+
+.Encabezado figure{
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    padding: 1%;
+}
+
+.Encabezado  img{
+    width: 30%;
+}
+
+.Operaciones{
+    width: 75%;
+    display: flex;
+    justify-content: center;
+}
+
+.Operaciones nav{
+    width: 100%;
+}
+
+.Operaciones nav ul{
+    list-style: none;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.Operaciones nav ul li a{
+    color: whitesmoke;
+    background: #153448;
+    font-size: 17px;
+    text-decoration: none;
+    padding: 0.5rem;
+    margin: auto 6px;
+    border-radius: 20px;
+}
+
+.Operaciones nav ul li a:hover{
+    color: black;
+    background: #219C90;;
+}
+
+.P_Milenio{
+    display: flex;
+    flex-flow: column wrap;
+    padding: 10px;
+    width: 65%;
+    margin-top: 1rem;
+    align-items: center;
+    border-radius:25px ;
+    background: #F8C794;
+}
+
+.P_Milenio section{
+    display: flex;
+    flex-flow: column wrap;
+    width: 80%;
+    text-align: center;
+}
+
+.P_Milenio section h1{
+    color: #135D66;
+}
+
+.P_Milenio section p{
+    margin: 0% auto;
+    padding: 5px;
+    width: 60%;
+    color: #135D66;
+}
+
+.P_Milenio section ul{
+    margin: 0% auto;
+    padding: 5px;
+    width: 90%;
+    list-style: none;
+    display: flex;
+    flex-flow: column wrap;
+}
+
+.P_Milenio section ul li a{
+    color: whitesmoke;
+    background: #153448;
+    font-size: 17px;
+    text-decoration: none;
+    padding: 1%;
+    margin: auto;
+    border-radius: 20px;
+}
+
+.Articulos{
+    display: flex;
+    flex-flow: column wrap;
+    width: 40%;
+    margin: 1%;
+}
+
+.Art_1{
+    display: flex;
+    flex-flow: column wrap;
+    border-radius: 13px;
+    width: 90%;
+    border: 2px solid #153448;;
+    margin: auto;
+}
+
+.Art_1 article{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.Art_1 article header{
+    text-align: center;
+    background: #153448;
+    border-radius: 12px 12px 0px 0px;
+}
+
+h1{
+    margin: 1%;
+    font-weight: 100;
+}
+
+h4{
+    color: #219C90;
+    padding: 0%;
+    margin: 0%;
+}
+
+.Art_1 article figure{
+    width: 30%;
+}
+
+.Art_1 article figure img{
+    border-radius: 5px;
+    width: 100%;
+}
+
+.Art_1Txt{
+    width: 50%;
+}
+
+.Art_1Txt p{
+    text-align: justify;
+    font-size: 17px;
+    width: 100%;
+    color: #135D66;
+}
+
+.Art_2{
+    display: flex;
+    flex-flow: column wrap;
+    border: 2px solid  #153448;
+    border-radius: 13px;
+    width: 90%;
+    margin: 1% auto;
+}
+
+.Art_2 article{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.Art_2 article header{
+    width: 100%;
+    text-align: center;
+    background: #153448;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.Art_2 article figure{
+    width: 30%;
+    
+}
+
+.Art_2 article figure img{
+    border-radius: 5px;
+    width: 100%;
+}
+
+.Art_2 article figcaption{
+    color: #405D72;
+    text-align: center;
+}
+
+.Art_2Txt{
+    width: 50%;
+}
+
+.Art_2 article p{
+    text-align: justify;
+    width: 100%;
+    font-size: 17px;
+    color: #135D66;
+}
+
+.Lateral{
+    width: 30%;
+    border-radius: 26px;
+}
+
+.Content{ 
+    width: 90%;
+    margin: auto;
+}
+
+.Content aside{
+    display: flex;
+    flex-flow: row wrap;
+    width: 100%;
+}
+
+.Content  aside header{
+    text-align: center;
+    background: #F6B17A;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.Content aside header h2{
+    background: #153448;
+    font-size: 24px;
+    font-weight: 250;
+    border-radius: 26px;
+}
+
+.Turing{
+    width: 40%;
+    align-self: center;
+}
+
+.Turing  figure{
+    margin: 1% auto;
+    width: 80%;
+}
+
+.Content  p{
+    width: 50%;
+    margin: 1% auto;
+    text-align: justify;
+    color: #135D66;
+    font-size: 17px;
+}
+
+.Content figure img{
+    border-radius: 12px;
+    border: 3px solid #135D66;
+    width: 100%;
+}
+
+.Content  figure figcaption{
+    text-align: center;
+    font-size: 15px;
+    color: #135D66;
+}
+
+.Content  ol{
+    color: #135D66;
+    text-align: justify;
+    font-size: 17px;
+}
+
+.txt{
+    width: 65%;
+    margin: 1%;
+    border: 2px solid #153448;
+    border-radius: 13px;
+    color: #135D66;
+    
+}
+
+.txt section{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.txt1{
+    width: 45%;
+    margin: 1%;
+    
+
+}
+
+.txt1  header{
+    width: 90%;
+    text-align: center;
+    margin: 1% auto;
+}
+
+.txt1 p{
+    width: 90%;
+    margin: auto;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.Linea {
+    border-left: 2px solid #135D66; 
+    height: 240px; 
+    margin: auto;
+    position: relative;
+    transform: translateY(0%);
+}
+
+.Canales{
+    display: flex;
+    flex-flow: row wrap;
+    margin: 1% auto;
+    width: 45%;
+    
+    justify-content: center;
+}
+
+.Canales header{
+    text-align: center;
+    margin: 5% auto;
+    width: 90%;
+}
+
+.Canales a {
+    width: 20%;
+    margin: 1rem;
+}
+
+.Canales a img{
+    width: 100%;
+    margin: 4% auto;
+    border-radius: 12px;
+}
+
+footer{
+    width: 65%;
+    height: 60px;
+    text-align:center;
+    color: black;
+    background: rgb(238,174,202);
+    background: linear-gradient(90deg, rgba(238,174,202,1) 0%, rgba(148,187,233,1) 100%);
+    border-radius: 16px 16px 0px 0px;
+}

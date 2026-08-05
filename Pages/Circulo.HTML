@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Styles/Circulo.CSS">
+    <link rel="icon" href="../Imágenes/Circle.png">
+    <title>Círculo</title>
+</head>
+<body>
+    <div class="Padre">
+        <div class="Cont_1">
+            <header>
+                <h1>Conoce los datos del círculo!</h1>
+            </header>
+        </div>
+
+        <div class="Hijo">
+            <div class="Foto">
+                <figure>
+                    <img src="../Images/Crl.png" alt="">
+                </figure>
+            </div>
+    
+            <div class="Formulario">
+                <label for="Rd"> Radio:</label>
+                <input type="number" id="Rd">
+    
+                <label for="Ar"> Área:</label>
+                <input type="number" id="Ar">
+    
+                <label for="Dm"> Diámetro:</label>
+                <input type="number" id="Dm">
+                
+                <label for="Cf"> Circunferencia:</label>
+                <input type="number" id="Cf">
+
+                <div class="botones">
+                    <button class="Calcular" onclick="Calcular()">Calcular</button>
+                    <button class="Clear"  onclick="Limpiar()">Limpiar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../Scripts/Circulo.JS"></script>
+</body>
+</html>

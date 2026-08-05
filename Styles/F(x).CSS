@@ -1,0 +1,77 @@
+.Contenedor{
+    width: 70%;
+    background: #F6B17A;
+    display: flex;
+    flex-flow: row wrap;
+    margin: 1rem auto;
+    border-radius: 12px;
+    justify-content: center;
+}
+
+.Titulo{
+    background: #FFE8C8;
+    width: 100%;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.Titulo header{
+    width: 55%;
+    color: whitesmoke;
+    height: 40px;
+    margin: 1% auto;
+    text-align: center;
+    background: #153448;
+    border-radius: 36px;
+}
+
+.Foto{
+    width: 20%;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    
+}
+
+.Foto figure{
+    width: 40%;
+}
+
+.Foto figure img{
+    width: 100%;
+}
+
+form{
+    text-align: center;
+    width: 40%;
+    display: flex;
+    flex-flow: column wrap;
+    margin-bottom: 1%;
+}
+
+form input{
+    align-self: center;
+    text-align: center;
+    width: 70%;
+    border: 2px solid;
+    border-radius: 12px;
+    margin-top: 2%;
+}
+
+.Resolver{
+    color: whitesmoke;
+    width: 20%;
+    background: #4B70F5;
+}
+
+.Cl{
+    background: #06D001;
+        color: whitesmoke;
+        width: 20%;
+        border-radius: 12px;
+}
+
+.Ans{
+    color: green;
+    width: 90%;
+    align-self: center;
+}

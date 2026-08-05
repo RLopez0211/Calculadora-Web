@@ -1,0 +1,92 @@
+.Contenedor{
+    width: 70%;
+    background: #F6B17A;
+    display: flex;
+    flex-flow: row wrap;
+    margin: 1rem auto;
+    border-radius: 12px;
+    justify-content: center;
+}
+
+.Cont_1{
+    background: #FFE8C8;
+    width: 100%;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.Cont_1 header{
+    width: 45%;
+    color: whitesmoke;
+    height: 40px;
+    margin: 1% auto;
+    text-align: center;
+    background: #153448;
+    border-radius: 36px;
+}
+
+.Principal{
+    display: flex;
+    flex-flow: row wrap;
+    width: 60%;
+    justify-content:center;
+}
+
+.Foto{
+    width: 30%;
+}
+
+.Foto figure{
+    width: 50%;
+    margin: 30px auto;
+    margin-right: 10px;
+}
+
+.Foto figure img{
+    width: 100%;
+}
+
+.Conversor{
+    width: 50%;
+    text-align: center;
+    display: flex;
+    flex-flow: column wrap;
+}
+
+.Conversor input, select{
+    align-self: center;
+    text-align: center;
+    width: 70%;
+    border: 2px solid;
+    border-radius: 12px;
+    margin-top: 1%;
+}
+
+.botones{
+    width: 70%;
+    display:flex;
+    margin: 4%;
+    align-self: center;
+    flex-flow: row wrap;
+}
+
+.result-label{
+    text-align: center;
+    width: 100%;
+    font-size: 18px;
+    color: green;
+}
+
+.botones button{
+    color: whitesmoke;
+    width: 40%;
+    margin: auto;
+    border-radius: 12px;
+}
+
+.Cnv{
+    background: #4B70F5;
+}
+
+.Cl{
+    background: #06D001;
+}
